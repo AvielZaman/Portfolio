@@ -19,7 +19,7 @@ body {
 
 header {
     padding: 100px 50px;
-    background: linear-gradient(170deg,
+    background: linear-gradient(175deg,
             #0f8dac 0%,
             #0f8dac 65%,
             var(--body-background) 65%);
@@ -76,13 +76,13 @@ main h1 {
 
 /* MAIN */
 main {
-    padding: 100px 150px;
+    padding: 100px clamp(20px, 5vw, 150px);
 }
 
 .main-content {
     display: grid;
-    grid-template-columns: repeat(3, minmax(350px, 1fr));
-    gap: 60px;
+    grid-template-columns: repeat(3, minmax(260px, 1fr));
+    gap: 40px;
 }
 
 .card {
@@ -93,7 +93,7 @@ main {
 .card img {
     width: 100%;
     height: 480px;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
     box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
 }
@@ -127,45 +127,209 @@ main {
 }
 
 /* FOOTER */
-.footer{
-    display: flex;
-    gap: 20px;
-    background-color:  #0f8dac;
+footer {
+    background-color: #0f8dac;
 }
 
-.contact-details{
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+.contact-details {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     color: white;
-    padding: 130px;
     gap: 15px;
 }
 
-.contact-details h2{
+.contact-details h2 {
     font-size: 60px;
 }
 
-.contact-details p{
+.contact-details p {
     font-size: 40px;
 }
 
-.contact-details img{
+.contact-details img {
     width: 50px;
     height: auto;
 }
 
-.email{
+.email {
     display: flex;
     gap: 15px;
+    align-items: center;
 }
 
-.icons:last-child{
+.icons.last {
     justify-content: flex-start;
     gap: 20px;
 }
 
-#profile-picture{
-    padding: 130px;
-    width: 40%;
-    height: 40%;
+#profile-picture {
+    width: 25%;
+    object-fit: cover;
+    display: block;
+    padding: 50px;
+}
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 1024px) {
+    header {
+        padding: 80px 30px;
+    }
+
+    .head {
+        max-width: 650px;
+    }
+
+    #avatar {
+        width: 260px;
+        height: 330px;
+    }
+
+    .hero {
+        padding: 35px;
+    }
+
+    .hero h1,
+    main h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 60px 40px;
+    }
+
+    .main-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .card img {
+        height: 360px;
+    }
+
+    .footer {
+        padding: 0 40px;
+    }
+
+    .contact-details {
+        padding: 60px 0;
+    }
+
+    .contact-details h2 {
+        font-size: 46px;
+    }
+
+    .contact-details p {
+        font-size: 26px;
+    }
+
+    #profile-picture {
+        width: 35%;
+        height: 400px;
+        padding: 0;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        padding: 60px 20px;
+    }
+
+    .head {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #avatar {
+        width: 100%;
+        max-width: 320px;
+        height: 380px;
+        margin-bottom: -40px;
+    }
+
+    .hero {
+        margin-left: 0;
+        width: 100%;
+        padding: 40px 25px;
+    }
+
+    .hero h1,
+    main h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .icons {
+        justify-content: center;
+    }
+
+    main {
+        padding: 60px 20px;
+    }
+
+    .main-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .card img {
+        height: 280px;
+    }
+
+    .name-links {
+        padding: 15px;
+    }
+
+    .name-links h2 {
+        font-size: 26px;
+    }
+
+    .details {
+        padding: 15px;
+    }
+
+    .details p {
+        font-size: 17px;
+        padding-left: 0;
+    }
+
+    .footer {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .contact-details {
+        padding: 30px 0;
+    }
+
+    .contact-details h2 {
+        font-size: 34px;
+    }
+
+    .contact-details p {
+        font-size: 18px;
+    }
+
+    #profile-picture {
+        width: 100%;
+        max-width: 100%;
+        object-fit: contain;
+        padding: 0;
+    }
 }
