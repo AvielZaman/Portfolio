@@ -1,14 +1,14 @@
 -- calculator :
-https://github.com/AvielZaman/ODP--Calculator.git
+https://github.com/AvielZaman/The-Odin-Project-projects/tree/main/javascript/calculator
 
 -- weather-app:
-https://github.com/AvielZaman/ODP-WeatherApp.git
+https://github.com/AvielZaman/The-Odin-Project-projects/tree/main/javascript/weather-app
 
 -- battle-ship:
-https://github.com/AvielZaman/ODP-BattleShip.git
+https://github.com/AvielZaman/The-Odin-Project-projects/tree/main/javascript/battleship
 
 -- todo-list:
-https://github.com/AvielZaman/ODP--TodoList.git
+https://github.com/AvielZaman/The-Odin-Project-projects/tree/main/javascript/todo-list
 
 -- dog-cupid:
 https://github.com/AvielZaman/Cellular-Development---DogCupid.git
